@@ -85,7 +85,7 @@ September 2023 – November 2024
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: www.linkedin.com/in/suryaprakash04
 - GitHub: https://github.com/Surya-Prakash-Murugan
 
 ---
